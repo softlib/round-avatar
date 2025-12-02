@@ -1,0 +1,146 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{8417502F-26A2-47B6-BE9D-CB15ABDD88F8}</ProjectGuid>
+        <ProjectVersion>14.3</ProjectVersion>
+        <FrameworkType>VCL</FrameworkType>
+        <MainSource>Project1.dpr</MainSource>
+        <Base>True</Base>
+        <Config Condition="'$(Config)'==''">Debug</Config>
+        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <TargetedPlatforms>1</TargetedPlatforms>
+        <AppType>Application</AppType>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Base)'=='true') or '$(Base_Win32)'!=''">
+        <Base_Win32>true</Base_Win32>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win32)'!=''">
+        <Cfg_1_Win32>true</Cfg_1_Win32>
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_2)'!=''">
+        <Cfg_2>true</Cfg_2>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <DCC_Namespace>System;Xml;Data;Datasnap;Web;Soap;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;$(DCC_Namespace)</DCC_Namespace>
+        <Icon_MainIcon>$(BDS)\bin\delphi_PROJECTICON.ico</Icon_MainIcon>
+        <DCC_DcuOutput>.\$(Platform)\$(Config)</DCC_DcuOutput>
+        <DCC_ExeOutput>.\$(Platform)\$(Config)</DCC_ExeOutput>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win32)'!=''">
+        <DCC_Namespace>Winapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;$(DCC_Namespace)</DCC_Namespace>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <DCC_UsePackage>dxRichEditInplaceRS17;cxPivotGridChartRS17;dxCoreRS17;dac170;dxPSDBTeeChartRS17;RaizeComponentsVcl;dxPDFViewerRS17;dxPSTeeChartRS17;dxPScxSchedulerLnkRS17;dxPSdxGaugeControlLnkRS17;DBXInterBaseDriver;DataSnapServer;DataSnapCommon;dxPScxTLLnkRS17;SynEdit_R;DbxCommonDriver;dxRibbonRS17;vclimg;cxSchedulerWebServiceStorageRS17;dxPSdxDBTVLnkRS17;dbxcds;DOSCommandDR;vcldb;cxExportRS17;ibprovider170;dxPSCoreRS17;dxBarExtItemsRS17;dxGDIPlusRS17;dxNavBarRS17;dxSpreadSheetInplaceRichEditRS17;CustomIPTransport;cxLibraryRS17;cxGridRS17;dsnap;IndyIPServer;unidac170;IndyCore;HTTPGetDPK;CloudService;imageviewctrl;dxPScxCommonRS17;FmxTeeUI;dxSpreadSheetCoreDialogsRS17;oraprovider170;dxWizardControlRS17;dxPScxVGridLnkRS17;unidacfmx170;dxPScxExtCommonRS17;netsuiteprovider170;quickpdf915;dxRichEditDocumentModelRS17;dxPSdxLCLnkRS17;bindcompfmx;vcldbx;dxPSRichEditControlLnkRS17;cxSchedulerGridRS17;dbrtl;dxSpreadSheetReportDesignerRS17;bindcomp;inetdb;PKIECtrl17;dxBarRS17;exacttargetprovider170;DBXOdbcDriver;dxBarDBNavRS17;dxPSdxMapControlLnkRS17;vquery170;dxADOEMFRS17;xmlrtl;ibxpress;dxDockingRS17;PKIEDB17;bindengine;vclactnband;soaprtl;FMXTee;dxADOServerModeRS17;bindcompvcl;dxBarExtDBItemsRS17;dxPSPrVwRibbonRS17;FlatStyle_D10_3;vclie;dxSpreadSheetRS17;cxSchedulerRibbonStyleEventEditorRS17;vclZipForged17;dxmdsRS17;DBXInformixDriver;Intraweb;ZipMasterR;cxSchedulerTreeBrowserRS17;dxPsPrVwAdvRS17;dxPSdxPDFViewerLnkRS17;dxdborRS17;DBXFirebirdDriver;dsnapcon;inet;tdsprovider170;vclx;DBXSybaseASADriver;crcontrols170;dxRibbonCustomizationFormRS17;dxGaugeControlRS17;dbexpress;IndyIPClient;myRAR;dxRichEditControlCoreRS17;cxTreeListdxBarPopupMenuRS17;DBXSqliteDriver;dxPScxGridLnkRS17;fmx;IndySystem;TeeDB;mongoprovider170;magentoprovider170;bigcommerceprovider170;inetdbbde;vclib;DataSnapClient;dynamicsprovider170;dxPSdxSpreadSheetLnkRS17;dbfprovider170;DataSnapProviderClient;DBXSybaseASEDriver;OXml;dxServerModeRS17;cxPivotGridOLAPRS17;cxSchedulerRS17;MetropolisUILiveTile;dxPSLnksRS17;dxPSdxDBOCLnkRS17;cxVerticalGridRS17;vcldsnap;dacvcl170;dxRichEditCoreRS17;DBXDb2Driver;dxFlowChartAdvancedCustomizeFormRS17;frce;DBXOracleDriver;db2provider170;vclribbon;fmxase;vcl;dclInIOCP;DBXMSSQLDriver;IndyIPCommon;dxPSdxOCLnkRS17;dxFlowChartDesignerRS17;inetdbxpress;webdsnap;dxSpreadSheetCoreConditionalFormattingDialogsRS17;OMultiPanel_Design;adortl;CodeAuoCompleteDpk;dxSpreadSheetConditionalFormattingDialogsRS17;dxEMFRS17;dxtrmdRS17;dxPScxPCProdRS17;dxSpreadSheetCoreRS17;RaizeComponentsVclDb;rtl;freshbooksprovider170;DbxClientDriver;dxTabbedMDIRS17;odbcprovider170;dxComnRS17;ScriptTemplate;dxSkinsCoreRS17;liteprovider170;dxdbtrRS17;Tee;dxCloudServiceLibraryRS17;Klever;dclZipForged17;dxorgcRS17;svnui;IndyProtocols;DBXMySQLDriver;sugarprovider170;bindcompdbx;TeeUI;dxPScxPivotGridLnkRS17;dxSpellCheckerRS17;quickbooksprovider170;vcltouch;zohoprovider170;websnap;dxTileControlRS17;pgprovider170;VclSmp;adsprovider170;FindDialogEx;dxRichEditControlRS17;cxPivotGridRS17;DataSnapConnectors;dxFlowChartLayoutsRS17;dacfmx170;salesforceprovider170;fmxobj;XLSSpreadSheet2_DXE3;cxTreeListRS17;dxPSdxFCLnkRS17;accessprovider170;unidacvcl170;svn;dxFlowChartRS17;aseprovider170;fmxdae;mailchimpprovider170;dxHttpIndyRequestRS17;bdertl;VirtualTreesR;dxMapControlRS17;DataSnapIndy10ServerTransport;dxDBXServerModeRS17;myprovider170;$(DCC_UsePackage)</DCC_UsePackage>
+        <VerInfo_Keys>CompanyName=;FileDescription=;FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=;ProductVersion=1.0.0.0;Comments=</VerInfo_Keys>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1)'!=''">
+        <DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+        <DCC_DebugDCUs>true</DCC_DebugDCUs>
+        <DCC_Optimize>false</DCC_Optimize>
+        <DCC_GenerateStackFrames>true</DCC_GenerateStackFrames>
+        <DCC_DebugInfoInExe>true</DCC_DebugInfoInExe>
+        <DCC_RemoteDebug>true</DCC_RemoteDebug>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win32)'!=''">
+        <DCC_RemoteDebug>false</DCC_RemoteDebug>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2)'!=''">
+        <DCC_LocalDebugSymbols>false</DCC_LocalDebugSymbols>
+        <DCC_Define>RELEASE;$(DCC_Define)</DCC_Define>
+        <DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+        <DCC_DebugInformation>false</DCC_DebugInformation>
+    </PropertyGroup>
+    <ItemGroup>
+        <DelphiCompile Include="$(MainSource)">
+            <MainSource>MainSource</MainSource>
+        </DelphiCompile>
+        <DCCReference Include="Unit1.pas">
+            <Form>Form1</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <BuildConfiguration Include="Release">
+            <Key>Cfg_2</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Delphi.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Delphi.Personality>
+                <VersionInfo>
+                    <VersionInfo Name="IncludeVerInfo">False</VersionInfo>
+                    <VersionInfo Name="AutoIncBuild">False</VersionInfo>
+                    <VersionInfo Name="MajorVer">1</VersionInfo>
+                    <VersionInfo Name="MinorVer">0</VersionInfo>
+                    <VersionInfo Name="Release">0</VersionInfo>
+                    <VersionInfo Name="Build">0</VersionInfo>
+                    <VersionInfo Name="Debug">False</VersionInfo>
+                    <VersionInfo Name="PreRelease">False</VersionInfo>
+                    <VersionInfo Name="Special">False</VersionInfo>
+                    <VersionInfo Name="Private">False</VersionInfo>
+                    <VersionInfo Name="DLL">False</VersionInfo>
+                    <VersionInfo Name="Locale">2052</VersionInfo>
+                    <VersionInfo Name="CodePage">936</VersionInfo>
+                </VersionInfo>
+                <VersionInfoKeys>
+                    <VersionInfoKeys Name="CompanyName"/>
+                    <VersionInfoKeys Name="FileDescription"/>
+                    <VersionInfoKeys Name="FileVersion">1.0.0.0</VersionInfoKeys>
+                    <VersionInfoKeys Name="InternalName"/>
+                    <VersionInfoKeys Name="LegalCopyright"/>
+                    <VersionInfoKeys Name="LegalTrademarks"/>
+                    <VersionInfoKeys Name="OriginalFilename"/>
+                    <VersionInfoKeys Name="ProductName"/>
+                    <VersionInfoKeys Name="ProductVersion">1.0.0.0</VersionInfoKeys>
+                    <VersionInfoKeys Name="Comments"/>
+                    <VersionInfoKeys Name="CFBundleName"/>
+                    <VersionInfoKeys Name="CFBundleDisplayName"/>
+                    <VersionInfoKeys Name="CFBundleIdentifier"/>
+                    <VersionInfoKeys Name="CFBundleVersion"/>
+                    <VersionInfoKeys Name="CFBundlePackageType"/>
+                    <VersionInfoKeys Name="CFBundleSignature"/>
+                    <VersionInfoKeys Name="CFBundleAllowMixedLocalizations"/>
+                    <VersionInfoKeys Name="CFBundleExecutable"/>
+                </VersionInfoKeys>
+                <Excluded_Packages>
+                    <Excluded_Packages Name="C:\Users\Administrator\.boss\modules\82112052a3700459a7182b7be9591321\modules\.bpl\DOSCommandDR260.bpl">TurboPack DOSCommand Runtime Package for Delphi</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dcloffice2k170.bpl">Microsoft Office 2000 Sample Automation Server Wrapper Components</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dclofficexp170.bpl">Microsoft Office XP Sample Automation Server Wrapper Components</Excluded_Packages>
+                </Excluded_Packages>
+                <Source>
+                    <Source Name="MainSource">Project1.dpr</Source>
+                </Source>
+            </Delphi.Personality>
+            <Deployment/>
+            <Platforms>
+                <Platform value="Win32">True</Platform>
+            </Platforms>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+    <Import Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj" Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')"/>
+</Project>
